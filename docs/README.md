@@ -36,7 +36,7 @@ https://github.com/user-attachments/assets/3f205911-76e6-4ee9-96d1-ee07c37417cf
 ## 🏗 시스템 아키텍처
 
 <p align="center">
-  <img src="docs/architecture.png" width="100%"/>
+  <img src="architecture.png" width="100%"/>
 </p>
 
 - Android 앱의 요청은 NGINX를 거쳐 EC2의 Docker 컨테이너에서 실행 중인 Spring Boot 서버로 전달돼요
@@ -70,15 +70,3 @@ https://github.com/user-attachments/assets/3f205911-76e6-4ee9-96d1-ee07c37417cf
 
 <br>
 
-## 📚 개발 문서
-
-기능별 구현 원리와 API 명세는 `docs/`에 정리했어요.
-
-| 분야 | 문서 |
-| --- | --- |
-| 인증 | [카카오 로그인 · 회원가입](docs/kakao-auth-signup.md) · [JWT 인증](docs/jwt-authentication.md) |
-| 모임 | [모임 생성 · 초대](docs/모임생성-초대-개발.md) · [메인 홈 API](docs/메인홈-API-개발.md) · [모임 상세](docs/meeting-details.md) · [모임 생명주기 수정](docs/meeting-lifecycle-fix.md) |
-| 추천 | [추천 지역](docs/recommended-area.md) · [추천 장소](docs/recommended-place.md) · [대중교통 경로](docs/kakao-transit-route.md) |
-| 투표 | [투표](docs/vote.md) · [투표 확정 · 완료 흐름](docs/vote-confirmed-completed-flow.md) |
-| 알림 | [알림 기능 구현](docs/알림-기능-구현.md) · [알림 API 명세](docs/알림-API-명세.md) |
-| 배포 | [CI/CD 구성](docs/cicd-study.md) |
